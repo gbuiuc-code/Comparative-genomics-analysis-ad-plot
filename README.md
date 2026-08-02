@@ -1,2 +1,2 @@
 # Comparative-genomics-analysis-ad-plot
-Detailed R scripts for downstream comparative genomic analysis and visualization are provided.
+This repository presents a bacterial comparative genomics pipeline. Genome annotation was performed using Prokka, followed by pan-genome analysis and generation of a gene presence–absence matrix using Roary from Prokka-generated .gff files. The Linux-based annotation workflow is not included. Detailed R scripts for downstream comparative genomic analysis and visualization are provided.
